@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "title": "Microsoft 365: Frontier expands to public previews in Teams, Outlook, OneDrive, and SharePoint",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578225",
+      "date_friendly": "October 30, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-microsoft-365-frontier-expands-to-public-previews-in-teams-o"
+    },
+    {
+      "title": "Microsoft Teams: Activity in other accounts and orgs improvements",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577901",
+      "date_friendly": "October 30, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-microsoft-teams-activity-in-other-accounts-and-orgs-improvem"
+    },
+    {
+      "title": "Microsoft Copilot (Microsoft 365): [Education] Create multi-week unit plans with Teach",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577392",
+      "date_friendly": "October 30, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-microsoft-copilot-microsoft-365-education-create-multi-week"
+    },
+    {
+      "title": "Dynamics 365 Business Central: Sustainability Management - Add EUDR certification information",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573251",
+      "date_friendly": "October 30, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-dynamics-365-business-central-sustainability-management-add"
+    },
+    {
+      "title": "Microsoft Edge: Select Password from the context menu",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570662",
+      "date_friendly": "October 30, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-microsoft-edge-select-password-from-the-context-menu"
+    },
+    {
+      "title": "SharePoint Showcase: Refreshed SharePoint mobile app",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-showcase-refreshed-sharepoint-mobile-app/ba-p/4535415",
+      "date_friendly": "October 29, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-10-sharepoint-showcase-refreshed-sharepoint-mobile-app"
+    },
+    {
+      "title": "SharePoint Publish: The next steps for Viva Amplify and centralized corporate communications",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-publish-the-next-steps-for-viva-amplify-and/ba-p/4564204",
+      "date_friendly": "October 26, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-10-sharepoint-publish-the-next-steps-for-viva-amplify-and-centr"
+    },
+    {
+      "title": "Publish rich and interactive content with HTML pages in SharePoint",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/publish-rich-and-interactive-content-with-html-pages-in/ba-p/4565918",
+      "date_friendly": "October 22, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-10-publish-rich-and-interactive-content-with-html-pages-in-shar"
+    },
+    {
+      "title": "Microsoft Teams: AI Interpreter for Teams Events",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576711",
+      "date_friendly": "October 19, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-10-microsoft-teams-ai-interpreter-for-teams-events"
+    },
+    {
+      "title": "Introducing a team knowledge base, curated by Copilot and agents",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/introducing-a-team-knowledge-base-curated-by-copilot-and-agents/ba-p/4564203",
+      "date_friendly": "October 15, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-10-introducing-a-team-knowledge-base-curated-by-copilot-and-age"
+    },
+    {
+      "title": "What’s new in Copilot in SharePoint: October 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-october-2026/ba-p/4535423",
+      "date_friendly": "October 01, 2026",
+      "month_sort": "2026-10",
+      "month_label": "October 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-10-whats-new-in-copilot-in-sharepoint-october-2026"
+    },
+    {
       "title": "Dynamics 365 Business Central: Development - Page Scripting enters General Availability",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=573384",
       "date_friendly": "September 30, 2026",
@@ -349,5 +459,5 @@
       "css_tag": "tag-blog"
     }
   ],
-  "last_updated": "2026-10-01"
+  "last_updated": "2026-11-01"
 }
