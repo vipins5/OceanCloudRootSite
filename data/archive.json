@@ -1,6 +1,106 @@
 {
   "items": [
     {
+      "title": "Planner: Custom templates in shared and private channels in Microsoft Teams",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582255",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-planner-custom-templates-in-shared-and-private-channels-in-m"
+    },
+    {
+      "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-microsoft-copilot-microsoft-365-export-copilot-responses-to"
+    },
+    {
+      "title": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582103",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-microsoft-teams-see-two-shared-screens-side-by-side-in-teams"
+    },
+    {
+      "title": "Dynamics 365 Commerce: Advanced product search",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582071",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-dynamics-365-commerce-advanced-product-search"
+    },
+    {
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582069",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-microsoft-copilot-microsoft-365-copilot-workspaces-organize"
+    },
+    {
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582068",
+      "date_friendly": "December 01, 2026",
+      "month_sort": "2026-12",
+      "month_label": "December 2026",
+      "source": "M365 Roadmap",
+      "css_tag": "tag-roadmap",
+      "article_slug": "news-2026-12-microsoft-copilot-microsoft-365-copilot-workspaces-add-an-ex"
+    },
+    {
+      "title": "SharePoint and OneDrive at Microsoft Ignite 2026: Putting AI-powered content to work",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-and-onedrive-at-microsoft-ignite-2026-putting-ai/ba-p/4535416",
+      "date_friendly": "November 20, 2026",
+      "month_sort": "2026-11",
+      "month_label": "November 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-11-sharepoint-and-onedrive-at-microsoft-ignite-2026-putting-ai"
+    },
+    {
+      "title": "Microsoft 365 Copilot and AI Agent readiness and resiliency with SharePoint Content Governance",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with/ba-p/4573034",
+      "date_friendly": "November 18, 2026",
+      "month_sort": "2026-11",
+      "month_label": "November 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-11-microsoft-365-copilot-and-ai-agent-readiness-and-resiliency"
+    },
+    {
+      "title": "SharePoint and OneDrive at Microsoft Ignite 2026: What to Expect",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/sharepoint-and-onedrive-at-microsoft-ignite-2026-what-to-expect/ba-p/4570019",
+      "date_friendly": "November 04, 2026",
+      "month_sort": "2026-11",
+      "month_label": "November 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-11-sharepoint-and-onedrive-at-microsoft-ignite-2026-what-to-exp"
+    },
+    {
+      "title": "Introducing SharePoint tools in Work IQ",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/introducing-sharepoint-tools-in-work-iq/ba-p/4569917",
+      "date_friendly": "November 03, 2026",
+      "month_sort": "2026-11",
+      "month_label": "November 2026",
+      "source": "SharePoint Blog",
+      "css_tag": "tag-blog",
+      "article_slug": "news-2026-11-introducing-sharepoint-tools-in-work-iq"
+    },
+    {
       "title": "Microsoft 365: Frontier expands to public previews in Teams, Outlook, OneDrive, and SharePoint",
       "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578225",
       "date_friendly": "October 30, 2026",
@@ -459,5 +559,5 @@
       "css_tag": "tag-blog"
     }
   ],
-  "last_updated": "2026-11-01"
+  "last_updated": "2026-12-02"
 }
